@@ -1,0 +1,13 @@
+finovapilot-website/
+├── package.json
+├── next.config.js
+├── pages/
+│   ├── index.js          # Главная
+│   ├── features.js       # Возможности
+│   └── demo.js          # Демо
+├── components/
+│   ├── Header.js
+│   ├── Hero.js
+│   └── FeaturesGrid.js
+└── styles/
+    └── globals.css
